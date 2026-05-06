@@ -1,0 +1,51 @@
+{
+  "name": "@chronoai/toolkit",
+  "version": "0.1.0",
+  "description": "Official toolkit for ChronoAI — reusable Features for common AI patterns",
+  "type": "module",
+  "exports": {
+    "./llm": {
+      "types": "./dist/llm/index.d.ts",
+      "import": "./dist/llm/index.js"
+    },
+    "./history": {
+      "types": "./dist/history/index.d.ts",
+      "import": "./dist/history/index.js"
+    },
+    "./prompt": {
+      "types": "./dist/prompt/index.d.ts",
+      "import": "./dist/prompt/index.js"
+    },
+    "./output-format": {
+      "types": "./dist/output-format/index.d.ts",
+      "import": "./dist/output-format/index.js"
+    },
+    "./output-parser": {
+      "types": "./dist/output-parser/index.d.ts",
+      "import": "./dist/output-parser/index.js"
+    },
+    "./dom-mount": {
+      "types": "./dist/dom-mount/index.d.ts",
+      "import": "./dist/dom-mount/index.js"
+    },
+    "./data-render": {
+      "types": "./dist/data-render/index.d.ts",
+      "import": "./dist/data-render/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "@chronoai/core": "^0.1.0"
+  },
+  "devDependencies": {
+    "@chronoai/core": "^0.1.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
